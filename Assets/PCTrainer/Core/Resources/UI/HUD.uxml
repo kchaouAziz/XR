@@ -1,0 +1,28 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="PCTrainer.uss" />
+    <ui:VisualElement name="hud-root" class="hud-root" picking-mode="Ignore">
+        <ui:VisualElement name="objective-panel" class="panel top-left">
+            <ui:Label name="scene-title" class="title" text="PC Trainer" />
+            <ui:Label name="objective" class="objective" text="" />
+            <ui:VisualElement name="checklist" />
+        </ui:VisualElement>
+        <ui:VisualElement name="stats-panel" class="panel top-right">
+            <ui:VisualElement name="stats" />
+            <ui:VisualElement name="bars" />
+        </ui:VisualElement>
+        <ui:VisualElement name="side-panel" class="panel side-panel">
+            <ui:Label name="side-title" class="panel-title" text="" />
+            <ui:VisualElement name="side-content" />
+        </ui:VisualElement>
+        <ui:VisualElement name="toasts" class="toasts" picking-mode="Ignore" />
+        <ui:VisualElement name="crosshair" class="crosshair" picking-mode="Ignore" />
+        <ui:Label name="prompt" class="prompt" text="" picking-mode="Ignore" />
+        <ui:VisualElement name="toolbar" class="toolbar" picking-mode="Ignore" />
+        <ui:VisualElement name="dialogue" class="panel dialogue">
+            <ui:Label name="dialogue-speaker" class="speaker" text="" />
+            <ui:Label name="dialogue-text" class="dialogue-text" text="" />
+            <ui:Label name="dialogue-hint" class="hint" text="[E] Continuer" />
+        </ui:VisualElement>
+        <ui:VisualElement name="modal-layer" class="modal-layer" />
+    </ui:VisualElement>
+</ui:UXML>

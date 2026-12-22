@@ -1,0 +1,34 @@
+{
+    "name": "PCTrainer.Core.Editor",
+    "rootNamespace": "PCTrainer.Building",
+    "references": [
+        "PCTrainer.Core",
+        "Unity.InputSystem",
+        "Unity.AI.Navigation"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "PCT_INPUTSYSTEM",
+        "PCT_AINAV"
+    ],
+    "versionDefines": [
+        {
+            "name": "com.unity.inputsystem",
+            "expression": "1.0.0",
+            "define": "PCT_INPUTSYSTEM"
+        },
+        {
+            "name": "com.unity.ai.navigation",
+            "expression": "1.0.0",
+            "define": "PCT_AINAV"
+        }
+    ],
+    "noEngineReferences": false
+}

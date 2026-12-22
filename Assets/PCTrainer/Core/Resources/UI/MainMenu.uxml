@@ -1,0 +1,31 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="PCTrainer.uss" />
+    <ui:VisualElement name="menu-root" class="menu-root">
+        <ui:VisualElement class="menu-left">
+            <ui:Label text="PC TRAINER" class="menu-title" />
+            <ui:Label text="Simulateur d'assemblage et de dépannage informatique" class="menu-subtitle" />
+            <ui:Button name="btn-continue" text="Continuer" class="menu-btn" />
+            <ui:Button name="btn-new" text="Nouvelle partie" class="menu-btn" />
+            <ui:Button name="btn-levels" text="Ateliers" class="menu-btn" />
+            <ui:Button name="btn-settings" text="Paramètres" class="menu-btn" />
+            <ui:Button name="btn-quit" text="Quitter" class="menu-btn" />
+            <ui:Label name="credits" text="Crédits : 0" class="menu-credits" />
+        </ui:VisualElement>
+        <ui:VisualElement class="menu-right">
+            <ui:VisualElement name="panel-levels">
+                <ui:Label text="Choisissez un atelier" class="panel-heading" />
+                <ui:VisualElement name="card-grid" class="card-grid" />
+            </ui:VisualElement>
+            <ui:VisualElement name="panel-settings">
+                <ui:Label text="Paramètres" class="panel-heading" />
+                <ui:VisualElement class="settings-panel">
+                    <ui:Slider name="slider-sensitivity" label="Sensibilité souris" low-value="0.2" high-value="3" value="1" class="settings-row" />
+                    <ui:Slider name="slider-volume" label="Volume" low-value="0" high-value="1" value="0.8" class="settings-row" />
+                    <ui:Toggle name="toggle-fullscreen" label="Plein écran" class="settings-row" />
+                    <ui:Button name="btn-unlock" text="Débloquer tous les ateliers (démo)" class="btn" />
+                    <ui:Button name="btn-reset" text="Réinitialiser la progression" class="btn btn-secondary" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

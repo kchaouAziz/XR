@@ -1,0 +1,13 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="PCTrainer.uss" />
+    <ui:VisualElement name="pause-overlay" class="modal-layer">
+        <ui:VisualElement class="pause-panel">
+            <ui:Label text="Pause" class="modal-title" />
+            <ui:Button name="btn-resume" text="Reprendre" class="btn" />
+            <ui:Button name="btn-restart" text="Recommencer l'atelier" class="btn btn-secondary" />
+            <ui:Button name="btn-menu" text="Menu principal" class="btn btn-secondary" />
+            <ui:Button name="btn-quit" text="Quitter" class="btn btn-secondary" />
+            <ui:Label class="pause-help" text="ZQSD / WASD : se déplacer  •  Souris : regarder  •  Clic gauche : prendre / lâcher  •  F : lancer  •  R / molette : tourner l'objet  •  E : interagir  •  Clic droit : outil  •  1-3 : changer d'outil  •  Maj : courir  •  Tab : tableau de bord" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

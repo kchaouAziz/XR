@@ -1,0 +1,10 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="PCTrainer.uss" />
+    <ui:VisualElement name="loading-root" class="loading-root">
+        <ui:Label text="PC TRAINER" class="loading-title" />
+        <ui:Label name="loading-label" text="Chargement..." class="loading-label" />
+        <ui:VisualElement class="loading-bar">
+            <ui:VisualElement name="loading-fill" class="loading-fill" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

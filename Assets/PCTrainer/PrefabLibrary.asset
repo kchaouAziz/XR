@@ -1,0 +1,110 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bfa2a750eb3bf84ab242f506210e3087, type: 3}
+  m_Name: PrefabLibrary
+  m_EditorClassIdentifier: PCTrainer.Core.Editor::PCTrainer.Building.PrefabLibrary
+  entries:
+  - key: CPU
+    prefab: {fileID: 0}
+    rotationOffset: {x: 0, y: 0, z: 0}
+    scaleMultiplier: 1
+    note: "Mod\xE8le 3D : Processeur (CPU)"
+  - key: Cabinet
+    prefab: {fileID: 0}
+    rotationOffset: {x: 0, y: 0, z: 0}
+    scaleMultiplier: 1
+    note: "Armoire m\xE9tallique"
+  - key: Chair
+    prefab: {fileID: 0}
+    rotationOffset: {x: 0, y: 0, z: 0}
+    scaleMultiplier: 1
+    note: Chaise
+  - key: Cooler
+    prefab: {fileID: 0}
+    rotationOffset: {x: 0, y: 0, z: 0}
+    scaleMultiplier: 1
+    note: "Mod\xE8le 3D : Ventirad CPU"
+  - key: Desk
+    prefab: {fileID: 0}
+    rotationOffset: {x: 0, y: 0, z: 0}
+    scaleMultiplier: 1
+    note: "Table / \xE9tabli (dessus \xE0 la hauteur indiqu\xE9e)"
+  - key: GPU
+    prefab: {fileID: 0}
+    rotationOffset: {x: 0, y: 0, z: 0}
+    scaleMultiplier: 1
+    note: "Mod\xE8le 3D : Carte graphique"
+  - key: Monitor
+    prefab: {fileID: 0}
+    rotationOffset: {x: 0, y: 0, z: 0}
+    scaleMultiplier: 1
+    note: "\xC9cran d'ordinateur"
+  - key: Motherboard
+    prefab: {fileID: 0}
+    rotationOffset: {x: 0, y: 0, z: 0}
+    scaleMultiplier: 1
+    note: "Mod\xE8le 3D : Carte m\xE8re"
+  - key: NPC_Model
+    prefab: {fileID: -927199367670048503, guid: 14e8aebd9076f2aac369257e3b5bccaa, type: 3}
+    rotationOffset: {x: 0, y: 0, z: 0}
+    scaleMultiplier: 1
+    note: Personnage PNJ (variante 1)
+  - key: NPC_Model_2
+    prefab: {fileID: -927199367670048503, guid: 14e8aebd9076f2aac369257e3b5bccaa, type: 3}
+    rotationOffset: {x: 0, y: 0, z: 0}
+    scaleMultiplier: 1
+    note: Personnage PNJ (variante 2)
+  - key: NPC_Model_3
+    prefab: {fileID: -927199367670048503, guid: 14e8aebd9076f2aac369257e3b5bccaa, type: 3}
+    rotationOffset: {x: 0, y: 0, z: 0}
+    scaleMultiplier: 1
+    note: Personnage PNJ (variante 3)
+  - key: PCCase
+    prefab: {fileID: 0}
+    rotationOffset: {x: 0, y: 0, z: 0}
+    scaleMultiplier: 1
+    note: "Bo\xEEtier PC ouvert (pos\xE9 \xE0 plat)"
+  - key: PCTower
+    prefab: {fileID: 0}
+    rotationOffset: {x: 0, y: 0, z: 0}
+    scaleMultiplier: 1
+    note: "Tour PC compl\xE8te (vitrine du menu)"
+  - key: PSU
+    prefab: {fileID: 0}
+    rotationOffset: {x: 0, y: 0, z: 0}
+    scaleMultiplier: 1
+    note: "Mod\xE8le 3D : Alimentation"
+  - key: PartsTable
+    prefab: {fileID: 0}
+    rotationOffset: {x: 0, y: 0, z: 0}
+    scaleMultiplier: 1
+    note: "Table / \xE9tabli (dessus \xE0 la hauteur indiqu\xE9e)"
+  - key: Plant
+    prefab: {fileID: 0}
+    rotationOffset: {x: 0, y: 0, z: 0}
+    scaleMultiplier: 1
+    note: Plante
+  - key: RAM
+    prefab: {fileID: 0}
+    rotationOffset: {x: 0, y: 0, z: 0}
+    scaleMultiplier: 1
+    note: "Mod\xE8le 3D : Barrette de RAM"
+  - key: Shelf
+    prefab: {fileID: 0}
+    rotationOffset: {x: 0, y: 0, z: 0}
+    scaleMultiplier: 1
+    note: "\xC9tag\xE8re"
+  - key: Workbench
+    prefab: {fileID: 0}
+    rotationOffset: {x: 0, y: 0, z: 0}
+    scaleMultiplier: 1
+    note: "Table / \xE9tabli (dessus \xE0 la hauteur indiqu\xE9e)"
