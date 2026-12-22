@@ -14,7 +14,7 @@ namespace PCTrainer
         public bool isFaulty;
         [Tooltip("Fragile parts get damaged when they hit something too hard.")]
         public bool fragile = true;
-        public float breakSpeed = 10f;
+        public float breakSpeed = 5f;
 
         public bool IsDamaged { get; private set; }
         public Socket CurrentSocket { get; internal set; }
@@ -37,6 +37,9 @@ namespace PCTrainer
         void OnCollisionEnter(Collision c)
         {
             if (!fragile || IsDamaged || CurrentSocket != null) return;
+            // No damage while the player is carrying this part, or when a carried object hits it
+            if (TryGetComponent<Grabbable>(out var self) && self.IsHeld) return;
+            if (c.rigidbody && c.rigidbody.TryGetComponent<Grabbable>(out var other) && other.IsHeld) return;
             if (c.relativeVelocity.magnitude >= breakSpeed) MarkDamaged();
         }
 
